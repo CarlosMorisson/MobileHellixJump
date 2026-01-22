@@ -21,9 +21,9 @@ public class Error : MonoBehaviour {
         }
         else if(ball != null && LevelController.instance.scoreInRow > 1)
         {
-			Ball.Instance.PlataformDestroyEvent(other.transform.parent);
+			print(transform.parent.parent.name);
+			Ball.Instance.PlataformDestroyEvent(transform.parent.parent);
         }
 
-		
 	}
 }

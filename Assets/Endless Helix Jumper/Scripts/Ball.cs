@@ -45,7 +45,6 @@ public class Ball : MonoBehaviour {
 
 		GameObject Feedback = Instantiate(FeedbackImpact, transform.position,transform.rotation, other.transform);
 		Destroy(Feedback, 2f);
-
 		if (LevelController.instance.scoreInRow > 1)
         {
 			PlataformDestroyEvent(other.transform.parent);
@@ -56,7 +55,7 @@ public class Ball : MonoBehaviour {
     {
 	
 		GameObject DestroyFeedback = Instantiate(DestroyPlataformImpact, transform.position, transform.rotation, transformEvent.transform);
-		Destroy(DestroyFeedback, 2f);
+		Destroy(DestroyFeedback, 2f);    
 		Vector3 transformVector = transformEvent.localScale;
 		AudioController.Instance.PlaySFXAudio("Break");
 		transformEvent.transform.DOPunchScale(new Vector3(transformEvent.transform.localScale.x * 1.02f,

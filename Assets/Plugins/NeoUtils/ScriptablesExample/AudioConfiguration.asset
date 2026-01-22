@@ -26,7 +26,7 @@ MonoBehaviour:
               Clip: {fileID: 8300000, guid: a59855a5d9206c34b9950d13cdb27889, type: 3}
               Loop: 1
               Priority: 1
-              Volume: 0.05
+              Volume: 0.02
               Pitch: 1
               Pan: 0
               MinDistance: 0
@@ -35,7 +35,7 @@ MonoBehaviour:
       Value:
         AudioMixerGroup: {fileID: -3926276308457511099, guid: 0cefb3748ba55a54aa76b46c9bde0e41,
           type: 2}
-        PoolLenght: 5
+        PoolLenght: 10
         Sounds:
           _valueKeyPairList:
           - Key: Bounce0
@@ -113,6 +113,16 @@ MonoBehaviour:
               Clip: {fileID: 8300000, guid: 5f67133c1ea149a4f88998615c1614ce, type: 3}
               Loop: 0
               Priority: 5
+              Volume: 1
+              Pitch: 1
+              Pan: 0
+              MinDistance: 0
+              MaxDistance: 0
+          - Key: Speed
+            Value:
+              Clip: {fileID: 8300000, guid: 9f14d54c9f3adb040a1591a8b1b9278f, type: 3}
+              Loop: 0
+              Priority: 17
               Volume: 1
               Pitch: 1
               Pan: 0

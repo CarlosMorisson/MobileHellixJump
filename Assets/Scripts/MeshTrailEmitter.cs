@@ -1,9 +1,12 @@
 using UnityEngine;
 using System.Collections;
+using DG.Tweening;
 
 public class MeshTrailEmitter : MonoBehaviour
 {
     public static MeshTrailEmitter Instance;
+    public Color FinalColor = Color.blue;
+    public Color InitialColor=Color.white;
     [Header("Trail Settings")]
     public float spawnInterval = 0.05f;
     public float spawnMinInterval = 0.05f;
@@ -26,14 +29,13 @@ public class MeshTrailEmitter : MonoBehaviour
     }
     private void Update()
     {
-        if(spawnInterval>= spawnMinInterval)
-        {
-            if(spawnInterval<0.1)
-                StartTrail();
-            else
-                StopTrail();
+
+        if (spawnInterval < 0.05 && LevelController.instance.scoreInRow > 1)
+            StartTrail();
+        else
+            StopTrail();
+        if (spawnInterval>= spawnMinInterval)
             spawnInterval -= Time.deltaTime;
-        }
     }
     private void OnEnable()
     {
@@ -52,12 +54,14 @@ public class MeshTrailEmitter : MonoBehaviour
     public void StopTrail()
     {
         emitting = false;
+        meshRenderer.material.DOColor(InitialColor, 0.02f);
     }
 
     IEnumerator EmitTrail()
     {
         emitting = true;
-
+        AudioController.Instance.PlaySFXAudio("Speed");
+        meshRenderer.material.DOColor(FinalColor, 0.02f);
         while (emitting)
         {
             CreateAfterImage();

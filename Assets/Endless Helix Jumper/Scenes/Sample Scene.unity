@@ -259,7 +259,7 @@ PrefabInstance:
     - target: {fileID: 114299517154823526, guid: 7c1b3e78f43fc1745ba5cde64906bdf7,
         type: 3}
       propertyPath: speed
-      value: 50
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 114512939067665676, guid: 7c1b3e78f43fc1745ba5cde64906bdf7,
         type: 3}
@@ -1221,8 +1221,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9d0cbb220367864ebfdb2167a925562, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeshTrailEmitter
-  spawnInterval: 1
-  spawnMinInterval: 0.05
+  FinalColor: {r: 0, g: 0, b: 1, a: 1}
+  InitialColor: {r: 1, g: 1, b: 1, a: 1}
+  spawnInterval: 0.5
+  spawnMinInterval: 0.01
   trailLifetime: 0.4
   minAlpha: 0.05
   trailParent: {fileID: 675499706}
@@ -5023,7 +5025,7 @@ PrefabInstance:
     - target: {fileID: 114299517154823526, guid: 7c1b3e78f43fc1745ba5cde64906bdf7,
         type: 3}
       propertyPath: speed
-      value: 50
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 114512939067665676, guid: 7c1b3e78f43fc1745ba5cde64906bdf7,
         type: 3}
