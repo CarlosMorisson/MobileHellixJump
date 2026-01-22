@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 38759429d72fca4488919aaafd6cfe63
+timeCreated: 1539097845
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 130452
+  packageName: Endless Helix Jumper
+  packageVersion: 1.1
+  assetPath: Assets/Endless Helix Jumper/Scripts/ScoreTrigger.cs
+  uploadId: 273458

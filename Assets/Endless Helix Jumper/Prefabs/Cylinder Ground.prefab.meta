@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3a0d13c5284716a4eaa8f94bf6173ea2
+timeCreated: 1539122291
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 130452
+  packageName: Endless Helix Jumper
+  packageVersion: 1.1
+  assetPath: Assets/Endless Helix Jumper/Prefabs/Cylinder Ground.prefab
+  uploadId: 273458

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2d495d9602bcc76428fdbba4264257d0
+timeCreated: 1539009581
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 130452
+  packageName: Endless Helix Jumper
+  packageVersion: 1.1
+  assetPath: Assets/Endless Helix Jumper/Materials/Default_Prototype.mat
+  uploadId: 273458
